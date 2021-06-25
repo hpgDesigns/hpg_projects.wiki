@@ -10,9 +10,10 @@ Users who use '''Opensuse''' and/or its derivatives can follow this link [[Opens
 {| class="wikitable collapsible"
 ! Easy method for Ubuntu and Debian users
 |-
-| On Ubuntu simply copy and paste this code into a file called "install.sh" and run it. Debian users should remove the add-apt-repository command. If it doesn't run make sure you have given it permission to be run as an executable.
+| On Ubuntu simply copy and paste this code into a file called "install.sh" and run it. Debian users should remove the add-apt-repository command. If it doesn't run make sure you have given it permission to be run as an executable.<br />
 <br /> 
-#!/bin/bash
+//#!/bin/bash
+<br />
 cd ~/<br /> 
 echo "Installing dependencies..."
 <br /> 
