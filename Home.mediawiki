@@ -1,4 +1,4 @@
-Welcome to the hpgDesigns wiki!
+Welcome to the hpgDesigns wiki on Installing Enigma to different Linux distributions! <br />
 
 The recommended way to install ENIGMA on Linux is by using the source code. Debian users should follow the instructions below.
 
