@@ -1,4 +1,5 @@
-[Arch Linux logo](https://imgur.com/PeVhGo5)
+![](/home/hughieg/Downloads/)
+[[File:arch_logo.png|link=https://imgur.com/PeVhGo5|caption]]
 
 The recommended way to install ENIGMA on Linux is by using the source code. Arch Linux users should follow the instructions below and Debian users can follow the [[Install:Linux|Debian Installation instructions]].
 
