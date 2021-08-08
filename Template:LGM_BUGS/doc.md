@@ -1,0 +1,5 @@
+  - {{LGM_BUGS}} -
+  - \[{{LGM_BUGS}} LGM Issue Tracker\] - \[ LGM Issue Tracker\]
+  - {{LGM_BUGS|1}} -
+  - \[{{LGM_BUGS|1}} Bug 1\] - \[ Bug 1\]
+  - {{LGM_BUGS|1|Bug 1}} -

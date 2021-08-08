@@ -1,0 +1,1 @@
+Use when the "who" of a sentence is vague or ambiguous.

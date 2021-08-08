@@ -1,0 +1,3 @@
+This template allows "=" to be used in template parameters.
+
+This template cannot be substituted.

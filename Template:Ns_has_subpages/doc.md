@@ -1,0 +1,1 @@
+Probably checks if a namespace has anything in it.

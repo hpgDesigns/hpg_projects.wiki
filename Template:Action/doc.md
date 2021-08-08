@@ -1,0 +1,1 @@
+    {{Action|Change Sprite}}

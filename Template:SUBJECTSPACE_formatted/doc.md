@@ -1,0 +1,1 @@
+Seems to assign values to each namespace. I don't understand.

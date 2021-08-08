@@ -1,0 +1,1 @@
+Deletes its first parameter. Seems to be notational.

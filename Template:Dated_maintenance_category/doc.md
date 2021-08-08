@@ -1,0 +1,1 @@
+Adds the page to a category if it's not a root page.
