@@ -1,5 +1,3 @@
-__NOTOC__  {{-}}
-
 ## Notation
 
 ## Description
