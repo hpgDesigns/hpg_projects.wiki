@@ -45,12 +45,13 @@ but you will need to use UNIX path conventions like shown above.
 
 * **Note that if you have previously edited /etc/profile to add another java to your path, you will need to remove that edit as well.**
 
+------
 **Building Games**
 
 When building games you will need either an Android emulator running or a phone connected with debugging privileges.
 
 To build an empty game you can run:
 
-  ANDROID_API_LEVEL=29 ANDROID_BUILD_TOOLS_VERSION=29.0.3 ./emake.exe -x Android -p SDL -g OpenGLES2 -a None -e Alarms,Paths -o /tmp/test
+  `ANDROID_API_LEVEL=29 ANDROID_BUILD_TOOLS_VERSION=29.0.3 ./emake.exe -x Android -p SDL -g OpenGLES2 -a None -e Alarms,Paths -o /tmp/test`
 
 If all goes well you will see an enigma app appear in the emulator or on the phone. Currently, It may display a white screen or just crash right away.
