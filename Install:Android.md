@@ -7,7 +7,7 @@ Android SDK and Android NDK Installed. Newer versions may work but are
 untested and will require source modification.
 
 Below are images of what your SDK manager should look like in Android Studio
-![]((https://i.imgur.com/MryHsWD.png))
+![](https://i.imgur.com/MryHsWD.png)
 
 ![](https://i.imgur.com/x4wbHtO.png)
 
@@ -25,13 +25,13 @@ Studio's AVD manager as well.
 make emake
 
 **On Windows there are a few additional fixes you will need to apply.** Android NDK doesn't seem to detect you are windows properly when running from msys terminal. To fix this we can edit 
-**D:\\AndroidSDK\\ndk\\22.0.6917172\\build\\core\\init.mk**lines 156-158 like so: 
+**D:\\AndroidSDK\\ndk\\22.0.6917172\\build\\core\\init.mk** lines 156-158 like so: 
 
-![]((https://imgur.com/a/ahh5tBJ))
+![](https://imgur.com/a/ahh5tBJ)
 
 Note that D:\\AndroidSDK will be a different path on your PC you can find it in the first box of 
 
-![]((https://i.imgur.com/MryHsWD.png))
+![](https://i.imgur.com/MryHsWD.png)
 
 Android requires specific versions of java and it's tools be in your %PATH%. To accommodate this you need to edit **C:/msys64/etc/profile** and at the bottom put:
 
@@ -52,6 +52,6 @@ When building games you will need either an Android emulator running or a phone 
 
 To build an empty game you can run:
 
-  `ANDROID_API_LEVEL=29 ANDROID_BUILD_TOOLS_VERSION=29.0.3 ./emake.exe -x Android -p SDL -g OpenGLES2 -a None -e Alarms,Paths -o /tmp/test`
+ `ANDROID_API_LEVEL=29 ANDROID_BUILD_TOOLS_VERSION=29.0.3 ./emake.exe -x Android -p SDL -g OpenGLES2 -a None -e Alarms,Paths -o /tmp/test`
 
 If all goes well you will see an enigma app appear in the emulator or on the phone. Currently, It may display a white screen or just crash right away.
