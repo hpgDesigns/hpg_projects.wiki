@@ -9,11 +9,11 @@ untested and will require source modification.
 Below are images of what your SDK manager should look like in Android
 Studio
 
-[1](https://i.imgur.com/MryHsWD.png)
+![]((https://i.imgur.com/MryHsWD.png))
 
-[2](https://i.imgur.com/x4wbHtO.png)
+![](https://i.imgur.com/x4wbHtO.png)
 
-[3](https://i.imgur.com/5MLkkrI.png)
+![](https://i.imgur.com/5MLkkrI.png)
 
 It is also recommended you set up an Android Emulator in Android
 Studio's AVD manager as well.
