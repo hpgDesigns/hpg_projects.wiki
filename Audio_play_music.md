@@ -1,3 +1,38 @@
+{{FuncTitle|audio_play_music|sound,loop}}
+== Description ==
+Plays a sound resource as music.
+
+== Parameters ==
+{| class="funcpars"
+! Parameter !! Data Type !! Description
+|-
+| sound || integer || index of the sound
+|-
+| loop || boolean || whether to loop the sound
+|}
+
+== Return Values ==
+'''void''': This function does not return anything.
+
+== Example Call ==
+<syntaxhighlight lang="edl">
+// demonstrates playing a sound as music
+audio_play_music(snd_bgmusic);
+</syntaxhighlight>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Notation
 
 ## Description
@@ -19,4 +54,3 @@ Document return values.
 Example of using the function.
 ```
 
-__NOTOC__
