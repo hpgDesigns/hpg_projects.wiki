@@ -1,3 +1,5 @@
+<p><img src="https://github.com/hpgDesigns/hpgDesigns/blob/main/Assets/wiki_pics/tutorial-pix_256.png" </p> 
+
 Here you can find tutorials on different parts of ENIGMA or even just
 information on how to use it's tools. Tutorials are for providing more
 in depth explanations than our Wiki documentation can so that it can
@@ -10,7 +12,7 @@ generally stay on topic.
 <tr class="odd">
 <td style="text-align: left;"><div style="position: relative; left:5px">
 
-<p><img src="Tutorial.png" title="fig:Tutorial.png" alt="Tutorial.png" /> <strong>Tutorials</strong></p>
+<p><strong>Tutorials</strong></p>
 </div></td>
 </tr>
 <tr class="even">
