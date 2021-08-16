@@ -23,7 +23,7 @@ generally stay on topic.
 <li><a href="Tutorials:Physics" title="wikilink">Physics</a></li>
 <li><a href="Tutorials:Graphics" title="wikilink">Graphics</a></li>
 <li><a href="Tutorials:Drawing" title="wikilink">Drawing</a></li>
-<li><a href="Tutorials:3D" title="wikilink">3D</a></li> [[Tutorial:_3D_for_GML]]
+ 3D [[Tutorial:3D for GML]]
 <li><a href="Tutorials:Audio" title="wikilink">Audio</a></li>
 <li><a href="Tutorials:Particles" title="wikilink">Particles</a></li>
 <li><a href="Tutorials:Data_Structures" title="wikilink">Data Structures</a></li>
