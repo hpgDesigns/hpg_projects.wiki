@@ -9,6 +9,7 @@ generally stay on topic.
 <tbody>
 <tr class="odd">
 <td style="text-align: left;"><div style="position: relative; left:5px">
+
 <p><img src="Tutorial.png" title="fig:Tutorial.png" alt="Tutorial.png" /> <strong>Tutorials</strong></p>
 </div></td>
 </tr>
