@@ -1,12 +1,22 @@
 ## Description
 
-General description of the function.
+This function returns an [array](Arrays "wikilink") of 16 values, corresponding to a given 4x4 matrix type.
 
 ## Parameters
 
-| Parameter | Description                                   |
-| --------- | --------------------------------------------- |
-| parameter | list parameters with a description of each... |
+| Parameter | Description                                           |
+| --------- | ----------------------------------------------------- |
+| type      | The type of matrix to get (see the _constants _listed)|
+
+
+
+|                    Matrix type Constants                    |
+| ------------------------------------------------------------|
+| Constant   |  Description                                   |
+|------------|------------------------------------------------|
+|matrix_view | the current view of the matrix                 |
+
+
 
 ## Return Values
 
