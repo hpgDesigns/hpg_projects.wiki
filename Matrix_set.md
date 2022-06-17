@@ -6,8 +6,8 @@ matrix_set(type, matrix);
 
 | Parameter | Description                                   |
 | --------- | --------------------------------------------- |
-| type      | The type of matrix to get the values of (Matrix Type Constants)|
-| matrix    | the matrix data as an array (matrix array)
+| type      | The type of matrix to get the values of (_Matrix Type Constants_)|
+| matrix    | the matrix data as an array (_matrix array_)
 
 ## Return Values
 
@@ -16,7 +16,6 @@ matrix_set(type, matrix);
 ## Example Call
 
 ``` edl
-// Example of using the function.
+matrix_set(matrix_world, m_array);
 ```
-
-__NOTOC__
+This code sets the values of the current world matrix to those stored in an array matrix "m_array".
