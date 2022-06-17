@@ -1,20 +1,24 @@
 ## Description
 
+matrix_get(type)
+
 This function returns an [array](Arrays "wikilink") of 16 values, corresponding to a given 4x4 matrix type.
 
 ## Parameters
 
 | Parameter | Description                                           |
 | --------- | ----------------------------------------------------- |
-| type      | The type of matrix to get (see the _constants _listed)|
+| type      | The type of matrix to get (see the _constants_ listed)|
 
 
 
-|                    Matrix type Constants                    |
-| ------------------------------------------------------------|
-| Constant   |  Description                                   |
-|------------|------------------------------------------------|
-|matrix_view | the current view of the matrix                 |
+## Matrix types Constants list
+
+| Constant         |  Description                             |
+|------------------|------------------------------------------|
+|matrix_view       | the current view  matrix                 |
+|matrix_projection | the current projection matrix            |
+|matrix_world      | the current world matrix                 |
 
 
 
@@ -25,6 +29,6 @@ This function returns an [array](Arrays "wikilink") of 16 values, corresponding 
 ## Example Call
 
 ``` edl
-// Example of using the function.
+some_array = matrix_get(matrix_view);
 ```
 
