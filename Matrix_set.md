@@ -1,12 +1,13 @@
 ## Description
 
-General description of the function.
+matrix_set(type, matrix);
 
 ## Parameters
 
 | Parameter | Description                                   |
 | --------- | --------------------------------------------- |
-| parameter | list parameters with a description of each... |
+| type      | The type of matrix to get the values of (Matrix Type Constants)|
+| matrix    | the matrix data as an array (matrix array)
 
 ## Return Values
 
