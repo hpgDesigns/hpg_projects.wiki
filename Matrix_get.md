@@ -18,4 +18,3 @@ General description of the function.
 // Example of using the function.
 ```
 
-__NOTOC__
