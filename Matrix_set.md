@@ -6,7 +6,7 @@ matrix_set(type, matrix);
 
 | Parameter | Description                                   |
 | --------- | --------------------------------------------- |
-| type      | The type of matrix to get the values of (_Matrix Type Constants_)|
+| type      | The type of matrix to get the values of ([_Matrix Type Constants_)](Matrix_get "wikilink")|
 | matrix    | the matrix data as an array (_matrix array_)
 
 ## Return Values
